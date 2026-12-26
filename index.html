@@ -4,185 +4,195 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pablo Escobar | Analista de Dados</title>
+    <title>Pablo Escobar | Análise de Dados</title>
+    <meta name="description"
+        content="Portfólio de Pablo Escobar, estudante de Sistemas de Informação na UEMS com foco em análise de dados e SQL.">
+    <meta property="og:title" content="Pablo Escobar | Análise de Dados">
+    <meta property="og:description" content="Estudante de Sistemas de Informação com foco em análise de dados e SQL.">
+    <meta property="og:type" content="website">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2315191c'/><path d='M7 25V17h4v8zM14 25V12h4v13zM21 25V7h4v18z' fill='%23FF9F1A'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&family=JetBrains+Mono:wght@400;700&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/tema.js"></script>
+    <script src="assets/idioma.js"></script>
 </head>
 
 <body>
 
-    <header>
-        <!-- LADO ESQUERDO -->
-        <div class="bg-light">
-            <p class="bold-text white-title">Currículo</p>
-            <p class="bold-text white-title">Portifólio Pessoal</p>
-            <div class="social-media">
-                <p class="white-media">Minha redes sociais</p>
-                <div class="align">
-                    <i class="fa-brands fa-facebook"></i>
-                    <i class="fa-brands fa-instagram"></i>
-                    <i class="fa-brands fa-facebook-messenger"></i>
-                </div>
-            </div>
-        </div>
-
-        <!-- LADO DIREITO: texto + foto -->
-        <div class="bg-dark">
-            <div class="header-content">
-                <div class="header-text">
-                    <p class="bold-text white-title">Olá!</p>
-                    <p class="bold-text white-title">Eu sou Pablo</p>
-                    <p class="bold-text white-title">Analista de <span class="highlight-text">Dados</span></p>
-                    <a id="line-color" href="#">O rosto da sua marca</a>
-                    <a id="line-color-inf" href="#">Saiba mais</a>
-                </div>
-                <div class="header-photo-wrap">
-                    <img src="assets/images/Foto_Perfil2 - Copia.png" alt="Pablo Escobar" class="header-photo">
-                </div>
-            </div>
-        </div>
+    <!-- ===== TOPO ===== -->
+    <header class="topo">
+        <nav class="container menu" aria-label="Menu principal">
+            <a class="menu-nome" href="#inicio">Pablo Escobar</a>
+            <ul>
+                <li><a href="#sobre" data-texto="menuSobre">Sobre</a></li>
+                <li><a href="#habilidades" data-texto="menuHabilidades">Habilidades</a></li>
+                <li><a href="#projetos" data-texto="menuProjetos">Projetos</a></li>
+                <li><a href="#contato" data-texto="menuContato">Contato</a></li>
+            </ul>
+            <button class="botao-idioma" id="botao-idioma" type="button" lang="en" aria-label="Switch to English">EN</button>
+            <button class="botao-tema" id="botao-tema" type="button" aria-label="Mudar para tela clara">
+                <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                <i class="fa-solid fa-moon" aria-hidden="true"></i>
+            </button>
+        </nav>
     </header>
 
     <main>
-        
-        <section class="about-inovation">
-            <div class="about-inovation-top">
-                <div class="about-inovation-img">
-                    <img src="assets/imagem 1.webp" alt="Análise de Dados">
-                </div>
-                <div class="about-img1">
-                    <h2>
-                       Quem sou eu?
-                        <span class="about-company">Porque me contratar?</span>
-                    </h2>
-                    <p>
-                        Sou Pablo Escobar, estudante de Sistemas de Informação com foco em Análise de
-                        Dados. Estou desenvolvendo habilidades em Python, SQL, Power BI, Excel, Estatística e
-                        Inteligência Artificial, sempre buscando transformar dados em decisões mais inteligentes.
-                    </p>
-                    <p>
-                        Meu objetivo é unir tecnologia e estratégia para gerar resultados reais e mensuráveis.
-                    </p>
-                </div>
-            </div>
 
-            <div class="about-icon">
-                <div class="about-icon-div">
-                    <i class="fa-solid fa-chart-line"></i>
-                    <p><span class="color-icon">Análise de Dados</span></p>
-                    <p>Transformo grandes volumes de dados em relatórios claros e acionáveis, apoiando decisões
-                        estratégicas com embasamento sólido e visualizações intuitivas.</p>
-                </div>
-                <div class="about-icon-div">
-                    <i class="fa-solid fa-database"></i>
-                    <p><span class="color-icon">Big Data & SQL</span></p>
-                    <p>Trabalho com pipelines de dados eficientes, integrando fontes diversas e garantindo qualidade,
-                        escalabilidade e performance no processamento de informações.</p>
-                </div>
-                <div class="about-icon-div">
-                    <i class="fa-solid fa-lightbulb"></i>
-                    <p><span class="color-icon">Business Intelligence</span></p>
-                    <p>Desenvolvo dashboards e relatórios em Power BI que traduzem dados brutos em insights de negócio,
-                        facilitando a tomada de decisão em tempo real.</p>
+        <!-- ===== APRESENTAÇÃO ===== -->
+        <section class="inicio" id="inicio">
+            <div class="container">
+                <h1 data-texto="titulo">Olá, eu sou Pablo. Estou me formando para trabalhar com <span class="destaque">dados</span>.</h1>
+                <p class="inicio-texto" data-texto="apresentacao">Curso Sistemas de Informação na UEMS e pratico análise de dados com Python e
+                    SQL. Hoje investigo como a pandemia mudou a corrida de São Silvestre.</p>
+                <div class="botoes">
+                    <a class="botao botao-principal" href="#projetos" data-texto="botaoProjetos">Ver projetos</a>
+                    <a class="botao" href="#contato" data-texto="botaoContato">Contato</a>
+                    <a class="botao" href="https://github.com/pabloesc-dev" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                    <a class="botao" href="https://www.linkedin.com/in/pablo-escobar-bb2418358/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
                 </div>
             </div>
         </section>
 
-        <!-- MEIO DA TELA -->
-        <div class="middle-section">
-            <div class="middle-text">
-                <p>Minha trajetória</p>
-                <h2>Experiência em <span class="middle-yellow-font">dados e tecnologia</span></h2>
-                <p>Cursando Sistemas de Informação e me especializando em análise de dados, desenvolvo projetos práticos
-                    com Python, SQL, Power BI e Estatística para construir uma base sólida e orientada a resultados.</p>
-            </div>
-            <div class="middle-image">
-                <img src="assets/images/analisedados.jpg" alt="Análise de Dados">
-            </div>
-        </div>
-
-        <div class="stats-bar">
-            <div class="stat-item">
-                <span class="stat-number">6+</span>
-                <span class="stat-label">Ferramentas</span>
-            </div>
-            <div class="stat-item">
-                <span class="stat-number">100%</span>
-                <span class="stat-label">Dedicação</span>
-            </div>
-            <div class="stat-item">
-                <span class="stat-number">2</span>
-                <span class="stat-label">Projetos</span>
-            </div>
-        </div>
-
-        <div class="tech-section">
-            <div class="tech-item tech-html">
-                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/python.svg" alt="Python" width="70" height="70">
-                <p>Python</p>
-            </div>
-            <div class="tech-item tech-css">
-                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/postgresql.svg" alt="SQL" width="70" height="70">
-                <p>SQL</p>
-            </div>
-            <div class="tech-item tech-js">
-                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/powerbi.svg" alt="Power BI" width="70" height="70">
-                <p>Power BI</p>
-            </div>
-        </div>
-
-
-        <div class="content-section">
-            <p class="content-label">Meus Projetos</p>
-            <p class="content-title">Transformando dados em <span>decisões inteligentes</span></p>
-            <p class="content-desc">Projetos em desenvolvimento — em breve novidades! Acompanhe minha evolução como analista de dados.</p>
-            <div class="image-grid">
-                <div class="img-card">
-                    <img src="assets/images/imagemDT1.jpg" alt="Data Analysis">
+        <!-- ===== SOBRE ===== -->
+        <section class="secao" id="sobre">
+            <div class="container sobre-grid">
+                <h2 data-texto="sobreTitulo">Sobre mim</h2>
+                <div class="sobre-texto">
+                    <p data-texto="sobre1">Meu objetivo é atuar como analista de dados, unindo tecnologia e estratégia para que as
+                        decisões sejam tomadas com base em informação, e não em achismo.</p>
+                    <p data-texto="sobre2">Na faculdade, pratico modelagem de banco de dados, consultas SQL e programação em PostgreSQL. Por
+                        conta própria, levo isso para dados reais, da coleta até a análise.</p>
+                    <dl class="dados-pessoais">
+                        <div>
+                            <dt data-texto="formacaoRotulo">Formação</dt>
+                            <dd data-texto="formacao">Sistemas de Informação, UEMS (7º período)</dd>
+                        </div>
+                        <div>
+                            <dt data-texto="localRotulo">Local</dt>
+                            <dd data-texto="local">Mato Grosso do Sul</dd>
+                        </div>
+                    </dl>
                 </div>
-                <div class="img-card">
-                    <img src="assets/images/imagemDT2.jpg" alt="Data Science">
-                </div>
-                <div class="img-card">
-                    <img src="assets/images/imagemDT3.jpg" alt="AI">
-                </div>
-            </div>
-        </div>
-        
-        <!-- SEÇÃO ANTES DO FOOTER -->
-        <section class="pre-footer">
-            <div class="pre-footer-left">
-                <p class="pre-footer-label">Sobre mim</p>
-                <h3>Transformando dados em<span class="highlight-text"> resultados reais</span></h3>
-            </div>
-            <div class="pre-footer-img">
-                <img src="assets/images/Foto_Perfil.png" alt="Foto Pablo Escobar">
-            </div>
-            <div class="pre-footer-text">
-                <p>Sou Pablo Escobar, estudante de Sistemas de Informação com foco em Análise de Dados. Tenho paixão
-                    por transformar dados brutos em insights que ajudam empresas a tomar decisões mais inteligentes.
-                    Estou sempre em busca de novos desafios para aplicar minha dedicação em projetos inovadores.</p>
             </div>
         </section>
 
-        <!-- FOOTER -->
-        <footer>
-            <div class="footer-left">
-                <p class="footer-label">Contatos</p>
-                <h3>Contato: <span class="highlight-text">Pablo Escobar</span></h3>
+        <!-- ===== HABILIDADES ===== -->
+        <section class="secao" id="habilidades">
+            <div class="container">
+                <h2 data-texto="habilidadesTitulo">Habilidades</h2>
+                <ul class="habilidades">
+                    <li>SQL</li>
+                    <li>PostgreSQL</li>
+                    <li>Python</li>
+                    <li>Power BI</li>
+                    <li>Excel</li>
+                    <li>GitHub</li>
+                    <li data-texto="estatistica">Estatística básica</li>
+                </ul>
             </div>
-            <div class="footer-contacts">
-                <p><i class="fa-solid fa-mobile-screen"></i> (67) 99624-5832</p>
-                <p><i class="fa-solid fa-envelope"></i> escobar9915@gmail.com</p>
-                <p><i class="fa-solid fa-location-dot"></i> Elizabeth Rubiano, 560</p>
+        </section>
+
+        <!-- ===== PROJETOS =====
+             Quando um projeto estiver pronto, troque o status e adicione o link:
+             <a href="https://github.com/pabloesc-dev/NOME-DO-REPOSITORIO">Ver código</a> -->
+        <section class="secao" id="projetos">
+            <div class="container">
+                <h2 data-texto="projetosTitulo">Projetos</h2>
+                
+                <!-- Projeto principal -->
+                <article class="principal">
+                    <div class="principal-texto">
+                        <p class="status" data-texto="silvestreStatus">Em andamento</p>
+                        <h3 data-texto="silvestreTitulo">São Silvestre antes e depois da pandemia</h3>
+                        <p data-texto="silvestre1">O desempenho e o perfil dos corredores amadores mudaram quando a prova voltou? Para
+                            responder, comparo as edições de 2016 a 2019 com as de 2022 a 2025.</p>
+                        <p data-texto="silvestre2">A base reúne <strong>264.821 resultados</strong> de 9 edições, que coletei na web, tratei e
+                            carreguei em um banco PostgreSQL.</p>
+                        <p class="tecnologias">Python, pandas, BeautifulSoup, SQLAlchemy, PostgreSQL</p>
+                        <a class="link" href="https://github.com/pabloesc-dev/analise-sao-silvestre" target="_blank" rel="noopener" data-texto="silvestreLink">Ver código no
+                            GitHub</a>
+                    </div>
+
+                    <figure class="codigo">
+                        <figcaption data-texto="consultaTitulo">O tempo de prova mudou de um ano para o outro?</figcaption>
+<pre><code><b>SELECT</b> ano,
+       <b>COUNT</b>(id_resultado) <b>AS</b> qtd_pessoas,
+       <b>PERCENTILE_CONT</b>(0.5) <b>WITHIN GROUP</b> (
+         <b>ORDER BY</b> tempo_segundos
+       ) <b>AS</b> mediana,
+       <b>ROUND</b>(<b>AVG</b>(tempo_segundos), 2) <b>AS</b> media
+<b>FROM</b> resultados
+<b>WHERE</b> ano <b>BETWEEN</b> 2016 <b>AND</b> 2025
+<b>GROUP BY</b> ano
+<b>ORDER BY</b> ano;</code></pre>
+                    </figure>
+
+                    <!-- Ao avançar uma etapa, mova o texto e a classe "atual" ou "feita" -->
+                    <ol class="etapas">
+                        <li class="feita" data-texto="etapa1"><strong>Coleta e limpeza</strong> Feita, completando 2022</li>
+                        <li class="feita" data-texto="etapa2"><strong>Banco de dados</strong> Concluído</li>
+                        <li class="atual" data-texto="etapa3"><strong>Análise em SQL</strong> Em andamento</li>
+                        <li data-texto="etapa4"><strong>Gráficos no Power BI</strong> Próxima etapa</li>
+                    </ol>
+                </article>
+
+                <!-- Outros projetos -->
+                <article class="projeto">
+                    <h3 data-texto="pesquisaTitulo">Um Estudo Comparativo entre Modelos Populares para Geração de Código com IA</h3>
+                    <div>
+                        <p data-texto="pesquisa1">Pesquisa de Iniciação Científica que compara, com métricas de software, o código gerado por
+                            cinco modelos de IA: ChatGPT, Claude, Gemini, DeepSeek e Qwen.</p>
+                        <p data-texto="pesquisa2">Hoje estou definindo quais métricas serão usadas para avaliar tamanho, complexidade,
+                            acoplamento e coesão do código.</p>
+                        <p class="tecnologias" data-texto="pesquisaAreas">Engenharia de Software, inteligência artificial, métricas de software</p>
+                    </div>
+                    <p class="status" data-texto="pesquisaStatus">Em andamento<br>Desde set. de 2026</p>
+                </article>
+
+                <article class="projeto">
+                    <h3 data-texto="fraudeTitulo">Detecção de fraude</h3>
+                    <div>
+                        <p data-texto="fraude">Meu próximo passo, agora em ciência de dados: usar análise estatística e aprendizado de
+                            máquina para identificar fraudes.</p>
+                        <p class="tecnologias" data-texto="fraudeAreas">Ciência de dados, estatística, machine learning</p>
+                    </div>
+                    <p class="status" data-texto="fraudeStatus">Próximo projeto</p>
+                </article>
             </div>
-            <div class="footer-bottom">
-                <p>Feito com <i class="fa-solid fa-heart" style="color: red;"></i> por Pablo</p>
-            </div>
-        </footer>
+        </section>
+
     </main>
 
+    <!-- ===== CONTATO ===== -->
+    <footer class="contato" id="contato">
+        <div class="container contato-grid">
+            <div>
+                <p class="contato-rotulo" data-texto="contatoRotulo">Contatos</p>
+                <h2 data-texto="contatoTitulo">Contato: <span class="destaque">Pablo Escobar</span></h2>
+            </div>
+            <ul>
+                <li><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i><a href="tel:+5567996245832">(67)
+                        99624-5832</a></li>
+                <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a
+                        href="mailto:escobar9915@gmail.com">escobar9915@gmail.com</a></li>
+                <li><i class="fa-brands fa-github" aria-hidden="true"></i><a
+                        href="https://github.com/pabloesc-dev" target="_blank" rel="noopener">github.com/pabloesc-dev</a></li>
+                <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i><a
+                        href="https://www.linkedin.com/in/pablo-escobar-bb2418358/" target="_blank" rel="noopener">linkedin.com/in/pablo-escobar-bb2418358</a></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span data-texto="contatoLocal">Mato Grosso do Sul</span></li>
+            </ul>
+            <p class="assinatura" data-texto="assinatura">Feito com <i class="fa-solid fa-heart" role="img" aria-label="amor"></i> por Pablo</p>
+        </div>
+    </footer>
+
 </body>
+
 </html>
